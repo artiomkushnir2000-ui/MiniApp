@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+.env
+.env.local
+backend/.env
+backend/dev.db
+backend/dist
+backend/uploads
+frontend/node_modules
+frontend/dist
+pnpm-lock.yaml
+yarn.lock

@@ -1,0 +1,16 @@
+{
+  "name": "sweetflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram Mini App for pastry order tracking",
+  "scripts": {
+    "dev": "concurrently \"npm:dev --workspace backend\" \"npm:dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend && npm run build --workspace backend",
+    "start": "npm run start --workspace backend",
+    "lint": "npm run lint --workspace frontend"
+  },
+  "workspaces": ["backend", "frontend"],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
